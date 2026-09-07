@@ -23,8 +23,8 @@ $(document).ready(async function() {
     
     await initStorage();
 
-    log('get env vars');
-    await getServerEnvVars();
+    //log('get env vars');
+    //await getServerEnvVars();
     
 
 });
@@ -38,12 +38,6 @@ async function initStorage(){
 }
 
 async function getServerEnvVars(){
-    await axios.get('/env').then((res)=>{
-        env = res.data;
-        //log(env);
-    }).catch((err)=>{
-        //log(err);
-    });
 }
 
 function initDOM(){
